@@ -1,0 +1,6 @@
+# bench/ and tests/ (no model files):
+mlx==0.32.5
+numpy
+# quality/ also needs the MLX port and Pillow; the weights are separate (see README):
+# minimax-h3-image-mlx @ git+https://github.com/felix-ab/minimax-h3-image-mlx@ef7f9f869d83f77261ad9eed5c72ad81ea6cd7f5
+# pillow
